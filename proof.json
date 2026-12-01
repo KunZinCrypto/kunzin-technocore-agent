@@ -1,0 +1,10 @@
+{
+    "schema": "technocore-contribution-proof-v2",
+    "artifact_url": "https://github.com/KunZinCrypto/kunzin-technocore-agent",
+    "commit": "ecaa744ff9a272ac17b05cc73aeb6a86a2ed6902",
+    "did": "did:key:z6MksffvQBVBAyzt3wkYiuzm8QFfVoJAnZMq7uBpeMTuJzti",
+    "issued_at": 1796144178,
+    "expires_at": 1803920178,
+    "nonce": "a3482b4f4e4e3f120935f77970436112",
+    "signature": "ITttEx2wzsvH_mj_aI1OslSdCM8qLvvWzZAt-B69wyRsSKx_bt6l7sgeUALQOdST2Cn7AP4elWPYCue71NbiBw"
+}
